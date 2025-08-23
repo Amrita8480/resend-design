@@ -1,1 +1,2 @@
-# resend-design
+# hughjass
+ SvelteKit & TailwindCSS web portfolio
